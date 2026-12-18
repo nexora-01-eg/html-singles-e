@@ -1,0 +1,4 @@
+<html><body><div id="a">wait-a</div><div id="b">wait-b</div><script>
+fetch("/api/items?view=today&page=1&per=1&sort=important").then(r=>r.json()).then(d=>{document.getElementById("a").textContent="SMALL-OK:"+d.total+":"+d.items[0].id}).catch(e=>{document.getElementById("a").textContent="SMALL-ERR:"+e.message});
+fetch("/api/items?view=today&page=1&per=25&sort=important").then(r=>r.json()).then(d=>{document.getElementById("b").textContent="BIG-OK:"+d.total+":"+d.items.length}).catch(e=>{document.getElementById("b").textContent="BIG-ERR:"+e.message});
+</script></body></html>

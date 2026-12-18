@@ -1,0 +1,1 @@
+<html><body><div id="o">waiting</div><script>fetch("/api/items?view=today").then(r=>r.json()).then(d=>{document.getElementById("o").textContent="ITEMS:"+d.total+" first:"+d.items[0].title.slice(0,50)}).catch(e=>{document.getElementById("o").textContent="FETCH-ERR:"+e.message})</script></body></html>
